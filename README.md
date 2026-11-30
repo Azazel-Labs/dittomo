@@ -1,6 +1,16 @@
-<p align="center"><img src="assets/brand/hero.png" alt="dittomo: one motion, any body" width="100%"></p>
+<div align="center">
 
-# dittomo
+# <img src="assets/brand/dittomo-icon.svg" alt="" height="32" align="absmiddle"> dittomo
+
+[![CI](https://github.com/Azazel-Labs/dittomo/actions/workflows/ci.yml/badge.svg)](https://github.com/Azazel-Labs/dittomo/actions/workflows/ci.yml)
+[![Rust 1.88+](https://img.shields.io/badge/rust-1.88%2B-orange?logo=rust)](https://www.rust-lang.org)
+[![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue)](LICENSE)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/zf9ncS4EW)
+[![Demo](https://img.shields.io/badge/demo-try_it_in_your_browser-8a2be2)](https://azazel-labs.github.io/dittomo/)
+
+</div>
+
+<p align="center"><img src="assets/brand/hero.png" alt="dittomo: one motion, any body" width="100%"></p>
 
 **One motion. Any body.** dittomo retargets an animation from one skeleton onto any other. The more alike the two rigs,
 the closer the copy, and a rig onto itself plays its clip unchanged. It keeps what makes a performance read as the same:
