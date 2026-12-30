@@ -82,9 +82,9 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "polysmelt"
-version = "0.18.2"
+version = "0.25.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "52aec4529cc2dfed3f5947cfce0dc6d7df6398a17060d1bcfe6b60a4f31f44bc"
+checksum = "0ebeb3ac39190747be71155f061ea58c71cb27383ed31040c7866c1874ed4770"
 dependencies = [
  "base64",
  "bytemuck",
